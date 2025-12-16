@@ -35,6 +35,12 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 
+dependencies:
+pip install psycopg[binary]
+pip install django djangorestframework djangorestframework-simplejwt psycopg2-binary django-cors-headers
+npx shadcn@latest add signup-01
+npx shadcn@latest add login-05
+
 http://localhost:8000/admin/
 → deve abrir a tela de admin
 
